@@ -1,7 +1,8 @@
 from math import radians, sin, cos, sqrt, atan2
 
 #Calulate distance function 
-
+# Just private Current latitude and longitude
+# and Destination Latitude and longitude 
 def calculate_distance(lat1, lon1, lat2, lon2):
 
     R = 6371000  # meters
